@@ -149,3 +149,9 @@ com.example.myapplicationinterface
 │   └── AddTaskFragment.kt  # Fragment Formulaire d'ajout
 └── MainActivity.kt         # Activité hôte et configuration Navigation
 ```
+
+## 🎥 Démonstration du projet
+
+👉 [Cliquez ici pour regarder la vidéo](https://drive.google.com/file/d/1tFqx65KpHfREwBKTl1-b7KD1iqalBgS4/view?usp=drive_link)
+👉 [Cliquez ici pour regarder la vidéo](https://drive.google.com/file/d/1BaO08Gray-WdDZzBWIPSM1-j-K1Gi1QT/view?usp=drive_link)
+
